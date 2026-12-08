@@ -1,61 +1,49 @@
 <div align="center">
-  <a href="https://lelozitos.github.io/Lelozitos/" target="_blank">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=00d27a&height=200&section=header&text=Leandro&fontSize=80&fontColor=ffffff&animation=fadeIn" alt="Header" />
-  </a>
+
+# Leandro Fabre
+
+**Quant developer · São Paulo**
+
+Software, data and markets. Quant Intern at **SulAmérica Investimentos**, building **Fullmere** on the side.
+
+[![Portfolio](https://img.shields.io/badge/portfolio-lelozitos.github.io-5cbfb3?style=flat-square)](https://lelozitos.github.io/Lelozitos/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-LeandroFabre-1d5c63?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/LeandroFabre)
+[![Email](https://img.shields.io/badge/email-lm.fabre%40hotmail.com-142120?style=flat-square&logo=maildotru&logoColor=white)](mailto:lm.fabre@hotmail.com)
+
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=00D27A&center=true&vCenter=true&width=600&lines=AI+Agents;RAG+Systems;Quant+Finance;Physics+Simulation;" alt="Typing SVG" />
-</div>
+---
 
-<p align="center">
-  Software developer working at intersection of AI and finance. I build AI agents, RAG pipelines, and MCP-integrated tools that let LLMs reason over real data and take real actions, alongside quantitative models, portfolio optimizers, risk engines, and algorithmic trading strategies that turn market noise into signal. In my free time I dig into F1 lap telemetry and run physics simulations just to watch particles behave in interesting ways.
-</p>
+<img src="assets/fullmere-symbol-green-1024px.png" width="64" align="left" alt="Fullmere" />
 
-<div align="center">
-  <br />
-  <a href="https://lelozitos.github.io/Lelozitos/" target="_blank">
-    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-00d27a?style=for-the-badge&logo=react&logoColor=black" alt="Portfolio" />
-  </a>
-</div>
+### Fullmere
 
-## 🛠️ Languages and Tools
+Alternative data for financial markets. Fullmere collects data from outside filings and quote screens and turns it into clean, timestamped, ticker-mapped datasets that analysts and quant teams can use directly in their research.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,cpp,c,rust&theme=dark" alt="My Skills" />
-  </a>
-</p>
+[![Fullmere on LinkedIn](https://img.shields.io/badge/Fullmere-LinkedIn-5cbfb3?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/company/fullmere)
 
-#### 🤖 AI, Agents & RAG
+<br clear="left" />
 
-`LLM Agents` `Retrieval-Augmented Generation` `Model Context Protocol (MCP)` `Multi-Agent Systems` `Tool Use`
+### Now
 
-#### 📈 Financial Engineering
+- **SulAmérica Investimentos, Quant Intern** (since 2025): a RAG/MCP AI pipeline for research data; models for yield curves, macro, fixed income, equities and credit; data pipelines and news sentiment tools.
 
-`Portfolio Optimization` `Algorithmic Trading` `Risk Metrics` `Covariance Denoising`
+### Projects
 
-#### 🔭 Physics & Simulation
+| Project | Description |
+|---|---|
+| [**IdleFinance**](https://github.com/Lelozitos/IdleFinance) | A pandas-native quant library covering Black-Litterman, covariance denoising, VaR/CVaR, fixed income and options Greeks |
+| [**quant_studies**](https://github.com/Lelozitos/quant_studies) | Notebooks running from probability theory to derivatives pricing, plus tests of market claims against real data |
+| **F1 Dashboard** | Historical and live Formula 1 telemetry analytics |
 
-`Fluid Dynamics (SPH)` `F1 Aerodynamics Models`
+### Stack
 
-## 📁 Repo Structure
+`Python` `C++` `Rust` `JavaScript` · `pandas` · `Portfolio optimization` `Risk modeling` `Yield curves` · `RAG` `MCP`
 
-This repo hosts my portfolio site (`lelozitos.github.io/Lelozitos`).
+### Keywords
 
-```
-Lelozitos/
-└── landing-page/   React + TypeScript SPA (CRA), source for portfolio site
-```
+`quantitative finance` `quant developer` `alternative data` `financial data` `market data` `data engineering` `data pipelines` `ETL` `algorithmic trading` `portfolio optimization` `Black-Litterman` `risk management` `VaR` `CVaR` `covariance estimation` `fixed income` `yield curve` `asset pricing` `derivatives pricing` `options` `Greeks` `backtesting` `time series` `sentiment analysis` `NLP` `machine learning` `LLM` `AI agents` `RAG` `MCP` `Python` `C++` `pandas` `high-performance computing` `Formula 1 telemetry` `São Paulo` `Brazil`
 
-## 📞 Contact Me
+---
 
-<div align="center">
-  <a href="mailto:lm.fabre@hotmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="40" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/LeandroFabre">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="40" alt="LinkedIn" />
-  </a>
-</div>
+<sub>This repo is the source of my portfolio: one static <code>index.html</code> plus <code>assets/</code>, with no build step. It is served by GitHub Pages from the <code>main</code> branch root.</sub>
